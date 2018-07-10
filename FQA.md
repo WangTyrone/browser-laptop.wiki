@@ -24,3 +24,6 @@ process exited with code 1
 error Command failed with exit code 1.
 info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
 ```
+
+# 解决办法
+` npm install node-abi`

@@ -39,8 +39,3 @@ info This module is OPTIONAL, you can safely ignore this error
 12. 新打开一个dos/power shell窗口，执行`yarn start`；
 13. 如果顺利，brave已经起来了。
 
-**想知道如何build成安装包吗？ 扫码，打钱！还想知道什么吗？扫码，打钱！**
-<div>
-<img src="https://zenglo.github.io/share/donate/weixin.jpg" width="300" />
-<img src="https://zenglo.github.io/share/donate/zhifubao.jpg" width="300" />
-</div>

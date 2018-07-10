@@ -27,3 +27,8 @@ info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this comm
 
 # 解决办法
 ` npm install node-abi`
+then
+ 这个目录.\browser-laptop-master\node_modules\electron-prebuilt 回生成相关的path文件及dist目录
+finally
+`yarn install`
+你已经成仙了
